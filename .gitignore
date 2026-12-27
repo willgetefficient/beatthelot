@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# wrangler local state
+.wrangler/
+
+# secrets and local env
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# logs and OS
+*.log
+.DS_Store
