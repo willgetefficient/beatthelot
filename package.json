@@ -1,0 +1,10 @@
+{
+  "name": "beatthelot",
+  "private": true,
+  "description": "Live beatthelot.com Cloudflare Worker: landing page, intake API, and /admin leads dashboard.",
+  "scripts": {
+    "build": "node scripts/build-bundle.mjs",
+    "deploy": "npm run build && npx wrangler deploy",
+    "db:migrate": "npx wrangler d1 execute beatthelot-db --remote --file=migrations/001_create_leads.sql"
+  }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Leads · BeatTheLot</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Outfit:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="admin-page">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"></span>BeatTheLot</a>
+      <p class="admin-user">Founder · signed in</p>
+    </div>
+  </header>
+  <div class="wrap">
+    <p class="kicker">Founder dashboard</p>
+    <h1>Intake requests</h1>
+    <p class="section-lede">Every landing-page signup lands here. Update the status as you source, negotiate, and send the Deal Sheet.</p>
+    <div class="admin-shell">
+      <div class="admin-toolbar">
+        <div class="filter-row" role="tablist" aria-label="Filter leads by status" id="filters"></div>
+        <p id="shown"></p>
+      </div>
+      <p class="form-error" id="admin-error" role="alert" hidden></p>
+      <div id="leads-root"><p class="section-lede">Loading leads…</p></div>
+    </div>
+  </div>
+</main>
+<script src="/admin.js" defer><\/script>
+</body>
+</html>
