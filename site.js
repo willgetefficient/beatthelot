@@ -5,34 +5,26 @@
     {
       badge: "Verified Dec 2026 · New · Full-size pickup",
       vehicle: "2026 Ford F-150 Lariat SuperCrew 4x4, 3.5L EcoBoost",
-      buyer: "Local: Maplecrest Ford of Mendham, NJ",
-      source: "Granger Ford, Granger, IA",
+      buyer: "Local: Northern NJ dealer",
+      source: "a Midwest volume dealer",
       localLabel: "Local advertised price",
       remoteLabel: "Out-of-state advertised price",
       localOtd: 62549,
       remoteOtd: 56693,
       shipping: 900,
-      detail: "Local VIN 1FTFW5L86TKF75462, MSRP $69,690, Your Price $62,549. Remote VIN 1FTFW5L88TKE98075, MSRP $69,430, Granger Price $56,693 including $180 doc fee. Conditional $1,000 rebate not counted.",
-      links: [
-        ["Local listing", "https://www.maplecrestford.com/new/Ford/2026-Ford-F-150-a770e154ac182461fa5f27e270029626.htm"],
-        ["Out-of-state listing", "https://www.grangerford.com/new-Des+Moines-2026-Ford-F+150-Lariat-1FTFW5L88TKE98075"]
-      ]
+      detail: "Local MSRP $69,690, advertised price $62,549. Out-of-state MSRP $69,430, advertised price $56,693 including $180 doc fee. Conditional $1,000 rebate not counted."
     },
     {
       badge: "Verified Dec 2026 · New · Full-size 3-row SUV",
       vehicle: "2026 Ford Expedition Active 4x4",
-      buyer: "Local: Wayne Ford, Wayne, NJ",
-      source: "Granger Ford, Granger, IA",
+      buyer: "Local: Northern NJ dealer",
+      source: "a Midwest volume dealer",
       localLabel: "Local advertised price",
       remoteLabel: "Out-of-state advertised price",
       localOtd: 73178,
       remoteOtd: 66801,
       shipping: 900,
-      detail: "Local VIN 1FMJU1J82TEA50937, MSRP $74,690 minus posted dealer discount $1,512 = $73,178. The dealer page does not itemize a doc fee. Remote VIN 1FMJU1J89TEA46092, MSRP $75,445, Granger Price $66,801 including $180 doc fee. Conditional $1,000 rebate not counted.",
-      links: [
-        ["Local listing", "https://www.waynefordcars.com/inventory/new-2026-ford-expedition-active-4x4-regular-1fmju1j82tea50937/"],
-        ["Out-of-state listing", "https://www.grangerford.com/new-Des+Moines-2026-Ford-Expedition-Active-1FMJU1J89TEA46092"]
-      ]
+      detail: "Local MSRP $74,690 minus posted dealer discount $1,512 = $73,178. The dealer page does not itemize a doc fee. Out-of-state MSRP $75,445, advertised price $66,801 including $180 doc fee. Conditional $1,000 rebate not counted."
     }
   ];
   function money(v) { return v.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }); }
@@ -47,7 +39,7 @@
     var card = el("article", "deal-card");
     card.appendChild(el("p", "badge", ex.badge));
     card.appendChild(el("h3", null, ex.vehicle));
-    card.appendChild(el("p", "deal-route", ex.buyer + " buyer · sourced in " + ex.source));
+    card.appendChild(el("p", "deal-route", ex.buyer + " · sourced from " + ex.source));
     var dl = el("dl");
     [[ex.localLabel || "Local OTD", ex.localOtd], [ex.remoteLabel || "Out-of-state OTD", ex.remoteOtd], ["Insured shipping (estimate)", ex.shipping], ["BeatTheLot fee", FEE], ["All-in delivered", allIn]].forEach(function (row, i) {
       var d = el("div", i === 4 ? "deal-total" : null);

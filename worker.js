@@ -271,8 +271,8 @@ Contact: hello@beatthelot.com
 
 Prices are advertised dealer prices before tax, title, and registration. Shipping is a planning estimate. Conditional rebates are excluded.
 
-- 2026 Ford F-150 Lariat SuperCrew 4x4: Maplecrest Ford of Mendham, NJ (VIN 1FTFW5L86TKF75462, MSRP $69,690) advertised at $62,549. Granger Ford, Granger, IA (VIN 1FTFW5L88TKE98075, MSRP $69,430) advertised at $56,693 including a $180 doc fee. Plus about $900 insured shipping and the $599 fee = $58,192 landed. Net savings: $4,357.
-- 2026 Ford Expedition Active 4x4: Wayne Ford, Wayne, NJ (VIN 1FMJU1J82TEA50937, MSRP $74,690 minus posted $1,512 dealer discount) at $73,178. Granger Ford, Granger, IA (VIN 1FMJU1J89TEA46092, MSRP $75,445) advertised at $66,801 including a $180 doc fee. Plus about $900 insured shipping and the $599 fee = $68,300 landed. Net savings: $4,878.
+- 2026 Ford F-150 Lariat SuperCrew 4x4: Northern NJ dealer (MSRP $69,690) advertised at $62,549. Midwest volume dealer (MSRP $69,430) advertised at $56,693 including a $180 doc fee. Plus about $900 insured shipping and the $599 fee = $58,192 landed. Net savings: $4,357.
+- 2026 Ford Expedition Active 4x4: Northern NJ dealer (MSRP $74,690 minus posted $1,512 dealer discount) at $73,178. Midwest volume dealer (MSRP $75,445) advertised at $66,801 including a $180 doc fee. Plus about $900 insured shipping and the $599 fee = $68,300 landed. Net savings: $4,878.
 
 ## How it works
 
