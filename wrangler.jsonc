@@ -1,0 +1,17 @@
+{
+  // Live Cloudflare Worker for https://beatthelot.com
+  "name": "beatthelot",
+  "main": "worker.bundle.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "beatthelot-db",
+      "database_id": "7a8d3510-c9d6-4903-869f-03b19b685b53"
+    }
+  ],
+  "routes": [
+    { "pattern": "beatthelot.com", "custom_domain": true },
+    { "pattern": "www.beatthelot.com", "custom_domain": true }
+  ]
+}
